@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Name>OneOffCommands - Export Elements To CSV</Name>
+    <Assembly>C:\Users\VB_User\Desktop\C#\ASvetlakov2000\OneOffCommands\OneOffCommands\bin\OneOffCommands.dll</Assembly>
+    <AddInId>c36db910-4592-48ab-9350-cf87944450a7</AddInId>
+    <FullClassName>OneOffCommands.Commands.ExportElementsToCsvCommand</FullClassName>
+    <VendorId>VB</VendorId>
+    <VendorDescription>One-time CSV export/import utility for Revit 2024</VendorDescription>
+  </AddIn>
+  <AddIn Type="Command">
+    <Name>OneOffCommands - Import Elements From CSV</Name>
+    <Assembly>C:\Users\VB_User\Desktop\C#\ASvetlakov2000\OneOffCommands\OneOffCommands\bin\OneOffCommands.dll</Assembly>
+    <AddInId>7db54ae3-2223-4b8c-a9a2-9a91ccad38c7</AddInId>
+    <FullClassName>OneOffCommands.Commands.ImportElementsFromCsvCommand</FullClassName>
+    <VendorId>VB</VendorId>
+    <VendorDescription>One-time CSV export/import utility for Revit 2024</VendorDescription>
+  </AddIn>
+</RevitAddIns>
